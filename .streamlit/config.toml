@@ -1,0 +1,29 @@
+[server]
+# Automatically rerun the application when Python source code changes
+runOnSave = true
+
+# Use native file watching on Windows (or watchdog if installed)
+fileWatcherType = "auto"
+
+# Fix the server port to keep it consistent throughout development
+port = 8501
+
+# Bind to localhost
+address = "localhost"
+
+# Disable opening a new browser tab on every single run/restart
+headless = false
+
+[browser]
+# Keep the browser connection pointing to localhost
+serverAddress = "localhost"
+serverPort = 8501
+gatherUsageStats = false
+
+[theme]
+base = "dark"
+primaryColor = "#22C55E"
+backgroundColor = "#111827"
+secondaryBackgroundColor = "#1F2937"
+textColor = "#F9FAFB"
+font = "sans serif"

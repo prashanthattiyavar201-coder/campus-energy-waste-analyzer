@@ -1,0 +1,2 @@
+Block Name,Room Number,Room Type,Observation Date,Observation Time,Occupancy Status,Lights Status,Fans Status,Number of Lights,Number of Fans,Wattage per Light,Wattage per Fan,Duration (Minutes),Data Source
+Academic Block A,A-101,Classroom,2026-11-20,14:30,Empty,ON,ON,6,4,40,75,60,TEMPLATE
